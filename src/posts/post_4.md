@@ -29,7 +29,7 @@ really, the award ceremony should speak for itself and that means i dont have mu
 
 take the time and watch the presentation, appreciate the effort we put into organizing all of this and then we even made a visual novel presentation about it. go to the jam page and see what our 5 additional judge picks were
 
-only thing i have something to comment on is that multiple people seem to have been struck by us pointing out that there were so many entries that we felt like werent "toxic yuri". well if you think your vn was not then it probably was not toxic yuri enough!
+only thing i have something to comment on is that multiple people seem to have been struck by us pointing out that there were so many entries that we felt like werent "toxic yuri". well if you think your vn was not then it probably was not toxic yuri enough!!
 
 while the presentation should explain what we mean by all this, if you have to wonder about it, maybe thats a sign you probs were holding back. skipped something cause you thought the story would be more palatable wihtout it? saw some other entry do something you yourself didnt dare to commit to? etc.
 
