@@ -14,16 +14,16 @@ permalink: /{{ title | slugify }}.html
 
 i wanted to collect my thoughts on toxic yuri vn jam 2. everyone else is doing it so why not me too. i mean. i made a whole presentation about it already that says most of what i wanted to say, i guess, but i didn't want it to just be like two hours of preaching. 
 
-[here you go](https://www.youtube.com/watch?v=BN8v9vYCvY0)
-[here's a peek behind the scenes too](https://bsky.app/profile/rainy.house/post/3n4y7x65ncc2i)
+[here you go](https://www.youtube.com/watch?v=BN8v9vYCvY0)<br>
+[here's a peek behind the scenes too](https://bsky.app/profile/rainy.house/post/3n4y7x65ncc2i)<br>
 
 like. it's the thing. i made art for you to understand what i am trying to communicate to you. the rest of this is like, bonus directors notes or something. it ended up being less specifically about the jam itself and more, well, just read it.
 
-go read the others' stuff too:
-[nadia](https://thatsvn.club/toxic-yuri-vn-jam-2-judging-has-concluded.html)
-[jill](https://killjill.itch.io/shortstop-by-the-sea/devlog/1891080/ssbts-tyvnj2-postmortem)
-[kyou](https://kyou.systems/tower/posts/2026-12-30_Post-Mortem/)
-[death](https://www.deaddeaddeath.red/ASSIGNED_READING.html)
+go read the others' stuff too:<br>
+[nadia](https://thatsvn.club/toxic-yuri-vn-jam-2-judging-has-concluded.html)<br>
+[jill](https://killjill.itch.io/shortstop-by-the-sea/devlog/1891080/ssbts-tyvnj2-postmortem)<br>
+[kyou](https://kyou.systems/tower/posts/2026-12-30_Post-Mortem/)<br>
+[death](https://www.deaddeaddeath.red/ASSIGNED_READING.html)<br>
 
 it kind of ended up being something else, though there's still some tyvnj2 specific thoughts in here. if this feels preachy, remember: this is MY blog post!!!
 
@@ -79,7 +79,7 @@ i think all of the winners, all of the judge picks, and all of my favorite games
 
 it's work that deserves support and MONEY, but nobody wants to give it that. this is by no means a unique occurance, but there was a dust-up on social media earlier this year between a big "Leftist Youtuber" (who just put out a video recently) and a trans woman who was deemed to be worth disrespecting and disregarding because of the company she kept. another "Leftist Youtuber," a different trans woman with a green "shinagami-eyes" tag to boot, had to chime in to protect her class comrade with a line i always think about:
 
-![yup its lily alexandre](/img/blog/post_5/lilyalexandre.webp)
+![yup its lily alexandre](/img/blog/post_5/yupitslilyalexandre.webp)
 
 lol. lmao. actually harming another human being materially is morally superior to jacking off to little girl cartoons. being a degen perv means you are subhuman scum and can be treated as such. 
 
@@ -93,25 +93,25 @@ before i go, here's some games that didn't get attention in the awards that i wa
 
 some of these games were actually in my personal top five, some are extremely good, and some are pretty cool. but i won't tell you which is which. i wish i could give them cash, but, maybe you can do it for me?
 
-(https://chalice-overflow.itch.io/hearttrophy)
-(https://easelflake.itch.io/fly-trap)
-(https://lily-ruth.itch.io/burning-gates)
-(https://speckle-vision.itch.io/no-matter-how-strange)
-(https://doggiewoggiez.itch.io/sweet-oil-of-vitriol)
-(https://tabbiedearest.itch.io/helleborine)
-(https://summertriangle.itch.io/contact-wound)
-(https://monicacallaghan.itch.io/half-step-hime)
-(https://ebicon.itch.io/fairy-chess)
-(https://adazzle.itch.io/god-is-right-clicking)
-(https://nullaboxes.itch.io/shell-game)
-(https://isahime.itch.io/celestial-counterfeiter)
-(https://bagenzo.itch.io/kaschei)
-(https://ashirah.itch.io/apple-seed)
-(https://barngrill.itch.io/that-good-idea)
-(https://projectfoolsring.itch.io/stepped-on-flowers)
-(https://23noko.itch.io/ff500)
-(https://ophanimkei.itch.io/veil-of-mammillaria)
-(https://xfleshpotx.itch.io/home3-sw33t-hom3)
+<br>[](https://chalice-overflow.itch.io/hearttrophy)
+<br>[](https://easelflake.itch.io/fly-trap)
+<br>[](https://lily-ruth.itch.io/burning-gates)
+<br>[](https://speckle-vision.itch.io/no-matter-how-strange)
+<br>[](https://doggiewoggiez.itch.io/sweet-oil-of-vitriol)
+<br>[](https://tabbiedearest.itch.io/helleborine)
+<br>[](https://summertriangle.itch.io/contact-wound)
+<br>[](https://monicacallaghan.itch.io/half-step-hime)
+<br>[](https://ebicon.itch.io/fairy-chess)
+<br>[](https://adazzle.itch.io/god-is-right-clicking)
+<br>[](https://nullaboxes.itch.io/shell-game)
+<br>[](https://isahime.itch.io/celestial-counterfeiter)
+<br>[](https://bagenzo.itch.io/kaschei)
+<br>[](https://ashirah.itch.io/apple-seed)
+<br>[](https://barngrill.itch.io/that-good-idea)
+<br>[](https://projectfoolsring.itch.io/stepped-on-flowers)
+<br>[](https://23noko.itch.io/ff500)
+<br>[](https://ophanimkei.itch.io/veil-of-mammillaria)
+<br>[](https://xfleshpotx.itch.io/home3-sw33t-hom3)
 
 ---
 
