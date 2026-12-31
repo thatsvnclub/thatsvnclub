@@ -1,15 +1,16 @@
 ---
 layout: layoutpost.html
 stylebb: css/style.css
-title: tyvnj2 postmortem// shame_sermon extended MIX
+title: tyvnj2 postmortem // shame_sermon extended MIX
 date: 2026-12-31
 tags:
   - thursdayrain
   - gamejam
-description: don't worry, i didn't forget auld acquaintence.
+description: don't worry, i didn't forget auld acquaintance.
 permalink: /{{ title | slugify }}.html
 ---
 # what's the point of feeling shame
+by // thursday
 [bgm // SOON](https://gal-official.bandcamp.com/track/soon-2)
 
 i wanted to collect my thoughts on toxic yuri vn jam 2. everyone else is doing it so why not me too. i mean. i made a whole presentation about it already that says most of what i wanted to say, i guess, but i didn't want it to just be like two hours of preaching. 
