@@ -93,25 +93,25 @@ before i go, here's some games that didn't get attention in the awards that i wa
 
 some of these games were actually in my personal top five, some are extremely good, and some are pretty cool. but i won't tell you which is which. i wish i could give them cash, but, maybe you can do it for me?
 
-<br>[](https://chalice-overflow.itch.io/hearttrophy)
-<br>[](https://easelflake.itch.io/fly-trap)
-<br>[](https://lily-ruth.itch.io/burning-gates)
-<br>[](https://speckle-vision.itch.io/no-matter-how-strange)
-<br>[](https://doggiewoggiez.itch.io/sweet-oil-of-vitriol)
-<br>[](https://tabbiedearest.itch.io/helleborine)
-<br>[](https://summertriangle.itch.io/contact-wound)
-<br>[](https://monicacallaghan.itch.io/half-step-hime)
-<br>[](https://ebicon.itch.io/fairy-chess)
-<br>[](https://adazzle.itch.io/god-is-right-clicking)
-<br>[](https://nullaboxes.itch.io/shell-game)
-<br>[](https://isahime.itch.io/celestial-counterfeiter)
-<br>[](https://bagenzo.itch.io/kaschei)
-<br>[](https://ashirah.itch.io/apple-seed)
-<br>[](https://barngrill.itch.io/that-good-idea)
-<br>[](https://projectfoolsring.itch.io/stepped-on-flowers)
-<br>[](https://23noko.itch.io/ff500)
-<br>[](https://ophanimkei.itch.io/veil-of-mammillaria)
-<br>[](https://xfleshpotx.itch.io/home3-sw33t-hom3)
+<br><https://chalice-overflow.itch.io/hearttrophy>
+<br><https://easelflake.itch.io/fly-trap>
+<br><https://lily-ruth.itch.io/burning-gates>
+<br><https://speckle-vision.itch.io/no-matter-how-strange>
+<br><https://doggiewoggiez.itch.io/sweet-oil-of-vitriol>
+<br><https://tabbiedearest.itch.io/helleborine>
+<br><https://summertriangle.itch.io/contact-wound>
+<br><https://monicacallaghan.itch.io/half-step-hime>
+<br><https://ebicon.itch.io/fairy-chess>
+<br><https://adazzle.itch.io/god-is-right-clicking>
+<br><https://nullaboxes.itch.io/shell-game>
+<br><https://isahime.itch.io/celestial-counterfeiter>
+<br><https://bagenzo.itch.io/kaschei>
+<br><https://ashirah.itch.io/apple-seed>
+<br><https://barngrill.itch.io/that-good-idea>
+<br><https://projectfoolsring.itch.io/stepped-on-flowers>
+<br><https://23noko.itch.io/ff500>
+<br><https://ophanimkei.itch.io/veil-of-mammillaria>
+<br><https://xfleshpotx.itch.io/home3-sw33t-hom3>
 
 ---
 
